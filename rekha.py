@@ -1,0 +1,2 @@
+print("rekha")
+print("ammu")
